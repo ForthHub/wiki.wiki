@@ -1,3 +1,3 @@
 Forth - this is unique concept designed to create a problem-oriented programming languages.
-You have a problem and you need to solve it. Forth not solve it. Forth solve nothing. But forth allow you to solve any problem. If you can handle Forth, of couse.
+You have a problem and you need to solve it? Forth not solve it. Forth solve nothing. But forth allow you to create solve any problem. If you can handle Forth, of couse.
 For those people who are develop with Forth - Forth has become an integral part of the mind and brain. We now forever lost for the mainstream. We have own path. Feel free to come with Forth.
