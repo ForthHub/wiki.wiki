@@ -24,7 +24,7 @@ But since the star-fetching API call often fails, is better to write the number 
 
 | :star: | Name / Link | Lang | Based on | Description |
 |:------:|:------------|:-----|:---------|:------------|
-|`22`|[Gforth](https://github.com/jkotlinski/durexforth)|Assembly||Modern C64 Forth|
+|`22`|[durexforth](https://github.com/jkotlinski/durexforth)|Assembly||Modern C64 Forth|
 |`3`|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror on GitHub (original is on Savannah)|
 |`44`|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|JONESFORTH|My ANS FORTH consistent version of jonesforth|
 |`20`|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
