@@ -7,7 +7,7 @@ If you're in a hurry just add the repository URL at the end of this page like th
 
 * https://github.com/USER_AND_REPO
 
-To do it properly copy and paste the following template row to the end of the table, replacing the placeholders with the real values.
+To do it properly copy and paste the following template row to the end of the table, replacing the placeholders with the real values.  Please keep the list in alphabetical order.
 
 |STARS|[NAME](https://github.com/USER_AND_REPO)|LANGUAGE|BASED_ON|SHORT_DESCRIPTION|
 
@@ -25,8 +25,8 @@ But since the star-fetching API call often fails, is better to write the number 
 | :star: | Name / Link | Lang | Based on | Description |
 |:------:|:------------|:-----|:---------|:------------|
 |`3`|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror on GitHub (original is on Savannah)|
-|`20`|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
 |`44`|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|JONESFORTH|My ANS FORTH consistent version of jonesforth|
+|`20`|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
 |`3`|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
 
 
