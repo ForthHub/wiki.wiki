@@ -26,15 +26,16 @@ But since the star-fetching API call often fails, is better to write the number 
 |`6`|[`cmFORTH`](https://github.com/ForthHub/cmFORTH)|`Forth`|`NC4016`||
 |`22`|[`durexforth`](https://github.com/jkotlinski/durexforth)|`Assembly`|`6502`|`Modern C64 Forth`|
 |`5`|[`FIG-Forth`](https://github.com/ForthHub/FIG-Forth)|`Forth`|`6502`||
-|`3`|[`Gforth`](https://github.com/forthy42/gforth)|`C`||`Gforth mirror on GitHub (original is on Savannah)`|
-|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`Assembly`|`x86`|`My ANS FORTH consistent version of jonesforth`|
+|`20`|[`Gforth`](https://github.com/forthy42/gforth)|`C`||`Gforth mirror`|
+|`3`|[`jeforth.3we`](https://github.com/hcchengithub/jeforth.3we)|``||`Gforth mirror on GitHub (original is on Savannah)`|
+|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`JavaScript`||`jeforth 3 words engine`|
 |`23`|[`JonesForth-arm`](https://github.com/M2IHP13-admin/JonesForth-arm)|`Assembly`|`ARM`|`An ARM port of X86 JonesForth`|
 |`49`|[`lbForth`](https://github.com/larsbrinkhoff/lbForth)|`Forth`|`x86`|`Self-hosting metacompiled Forth, bootstrapping from a few lines of C.`|
 |`7`|[`m3forth`](https://github.com/oco2000/m3forth)|`Forth`|`ARM`|`cross-compiler for cortex-m3 ARM microcontrollers`|
 |`6`|[`OSX-Forth`](https://github.com/vygr/OSX-Forth)|`Assembly`|`x86`|`Forth for OSX, bootstrap from x86 NASM then Forth only.`|
 |`9`|[`pettil`](https://github.com/chitselb/pettil)|`Assembly`|`6502`|`6502 Forth for the Commodore PET 2001`|
 |`8`|[`picforth`](https://github.com/samueltardieu/picforth)|`Forth`|`PIC16`|`Forth compiler for Microchip PIC16Fxxx microcontrollers`|
-|`20`|[`rtForth`](https://github.com/chengchangwu/rtforth)|`Rust`||`simple Forth implemented in Rust for realtime application`|
+|`3`|[`rtForth`](https://github.com/chengchangwu/rtforth)|`Rust`||`simple Forth implemented in Rust for realtime application`|
 |`46`|[`swapforth`](https://github.com/jamesbowman/swapforth)|`Assembly`|`J1, FT900, x64`|`Swapforth is a cross-platform 32-bit ANS Forth`|
 |`3`|[`uForth`](https://github.com/tcoram/uforth)|`C`||`A very portable (embeddable) switch threaded forth.`|
 
