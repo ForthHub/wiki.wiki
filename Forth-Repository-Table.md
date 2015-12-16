@@ -39,6 +39,6 @@ But since the star-fetching API call often fails, is better to write the number 
 |9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|6502 Forth for the Commodore PET 2001|
 |8|[PicForth](https://github.com/samueltardieu/picforth)|Forth|PIC16|Forth compiler for Microchip PIC16Fxxx microcontrollers|
 |3|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
-|46|[swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Swapforth is a cross-platform 32-bit ANS Forth|
+|46|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Swapforth is a cross-platform 32-bit ANS Forth|
 |3|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
 
