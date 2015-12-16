@@ -24,9 +24,9 @@ But since the star-fetching API call often fails, is better to write the number 
 
 | :star: | Name / Link | Lang | Based on | Description |
 |:------:|:------------|:-----|:---------|:------------|
-|![](https://img.shields.io/github/stars/chengchangwu/rtforth.svg?style=social&label=%20)|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
-|![](https://img.shields.io/github/stars/chengchangwu/jonesforth.svg?style=social&label=%20)|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|JONESFORTH|My ANS FORTH consistent version of jonesforth|
-|![](https://img.shields.io/github/stars/tcoram/uforth.svg?style=social&label=%20)|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
+|`3`|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
+|`44`|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|JONESFORTH|My ANS FORTH consistent version of jonesforth|
+|`3`|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
 
 
 * ...
