@@ -30,6 +30,7 @@ But since the star-fetching API call often fails, is better to write the number 
 |`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`Assembly`|`x86`|`My ANS FORTH consistent version of jonesforth`|
 |`49`|[`lbForth`](https://github.com/larsbrinkhoff/lbForth)|`Forth`|`x86`|`Self-hosting metacompiled Forth, bootstrapping from a few lines of C.`|
 |`7`|[`m3forth`](https://github.com/oco2000/m3forth)|`Forth`|`ARM`|`cross-compiler for cortex-m3 ARM microcontrollers`|
+|`6`|[`OSX-Forth`](https://github.com/vygr/OSX-Forth)|`Assembly`|`x86`|`Forth for OSX, bootstrap from x86 NASM then Forth only.`|
 |`8`|[`picforth`](https://github.com/samueltardieu/picforth)|`Forth`|`PIC16`|`Forth compiler for Microchip PIC16Fxxx microcontrollers`|
 |`20`|[`rtForth`](https://github.com/chengchangwu/rtforth)|`Rust`||`simple Forth implemented in Rust for realtime application`|
 |`46`|[`swapforth`](https://github.com/jamesbowman/swapforth)|`Assembly`|`J1, FT900, x64`|`Swapforth is a cross-platform 32-bit ANS Forth`|
