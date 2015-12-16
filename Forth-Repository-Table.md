@@ -25,6 +25,7 @@ But since the star-fetching API call often fails, is better to write the number 
 |:------:|:------------|:-----|:---------|:------------|
 |`6`|[`cmFORTH`](https://github.com/ForthHub/cmFORTH)|`Forth`|`NC4016`||
 |`22`|[`durexforth`](https://github.com/jkotlinski/durexforth)|`Assembly`|`6502`|`Modern C64 Forth`|
+|`60`|[`easyforth`](https://github.com/skilldrick/easyforth)|`JavaScript`||`Easy Forth is a small ebook for learning the Forth language.`|
 |`5`|[`FIG-Forth`](https://github.com/ForthHub/FIG-Forth)|`Forth`|`6502`||
 |`20`|[`Gforth`](https://github.com/forthy42/gforth)|`C`||`Gforth mirror`|
 |`3`|[`jeforth.3we`](https://github.com/hcchengithub/jeforth.3we)|`JavaScript`||`jeforth 3 words engine`|
