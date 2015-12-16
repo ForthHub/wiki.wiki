@@ -27,6 +27,7 @@ But since the star-fetching API call often fails, is better to write the number 
 |`3`|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror on GitHub (original is on Savannah)|
 |`44`|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|JONESFORTH|My ANS FORTH consistent version of jonesforth|
 |`20`|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||simple Forth implemented in Rust for realtime application|
+|`46`|[swapforth](https://github.com/jamesbowman/swapforth)|Assembly||Swapforth is a cross-platform 32-bit ANS Forth|
 |`3`|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
 
 
