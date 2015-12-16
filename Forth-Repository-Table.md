@@ -23,11 +23,11 @@ But since the star-fetching API call often fails, is better to write the number 
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:---------|:------------|
-|`22`|[`durexforth`](https://github.com/jkotlinski/durexforth)|`Assembly`|6502|`Modern C64 Forth`|
+|`22`|[`durexforth`](https://github.com/jkotlinski/durexforth)|`Assembly`|`6502`|`Modern C64 Forth`|
 |`3`|[`Gforth`](https://github.com/forthy42/gforth)|`C`||`Gforth mirror on GitHub (original is on Savannah)`|
-|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`Assembly`|x86|`My ANS FORTH consistent version of jonesforth`|
-|`49`|[`lbForth`](https://github.com/larsbrinkhoff/lbForth)|`Forth`|x86|`Self-hosting metacompiled Forth, bootstrapping from a few lines of C.`|
+|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`Assembly`|`x86`|`My ANS FORTH consistent version of jonesforth`|
+|`49`|[`lbForth`](https://github.com/larsbrinkhoff/lbForth)|`Forth`|`x86`|`Self-hosting metacompiled Forth, bootstrapping from a few lines of C.`|
 |`20`|[`rtForth`](https://github.com/chengchangwu/rtforth)|`Rust`||`simple Forth implemented in Rust for realtime application`|
-|`46`|[`swapforth`](https://github.com/jamesbowman/swapforth)|`Assembly`|J1, x64|`Swapforth is a cross-platform 32-bit ANS Forth`|
+|`46`|[`swapforth`](https://github.com/jamesbowman/swapforth)|`Assembly`|`J1, FT900, x64`|`Swapforth is a cross-platform 32-bit ANS Forth`|
 |`3`|[`uForth`](https://github.com/tcoram/uforth)|`C`||`A very portable (embeddable) switch threaded forth.`|
 
