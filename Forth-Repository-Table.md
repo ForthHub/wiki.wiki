@@ -27,10 +27,10 @@ But since the star-fetching API call often fails, is better to write the number 
 |`22`|[`durexforth`](https://github.com/jkotlinski/durexforth)|`Assembly`|`6502`|`Modern C64 Forth`|
 |`60`|[`easyforth`](https://github.com/skilldrick/easyforth)|`JavaScript`||`Easy Forth is a small ebook for learning the Forth language.`|
 |`5`|[`FIG-Forth`](https://github.com/ForthHub/FIG-Forth)|`Forth`|`6502`||
-|`7`|[`forth`](https://github.com/gnooth/forth)|`Assembly`|`x64`|64-bit native code Forth 200x for Windows and Linux x86-64|
+|`7`|[`forth`](https://github.com/gnooth/forth)|`Assembly`|`x64`|`64-bit native code Forth 200x for Windows and Linux x86-64`|
 |`20`|[`Gforth`](https://github.com/forthy42/gforth)|`C`||`Gforth mirror`|
 |`3`|[`jeforth.3we`](https://github.com/hcchengithub/jeforth.3we)|`JavaScript`||`jeforth 3 words engine`|
-|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`JavaScript`||`My ANS FORTH consistent version of jonesforth`|
+|`44`|[`jonesforth`](https://github.com/chengchangwu/jonesforth)|`Assembly`||`My ANS FORTH consistent version of jonesforth`|
 |`23`|[`JonesForth-arm`](https://github.com/M2IHP13-admin/JonesForth-arm)|`Assembly`|`ARM`|`An ARM port of X86 JonesForth`|
 |`49`|[`lbForth`](https://github.com/larsbrinkhoff/lbForth)|`Forth`|`x86`|`Self-hosting metacompiled Forth, bootstrapping from a few lines of C.`|
 |`7`|[`m3forth`](https://github.com/oco2000/m3forth)|`Forth`|`ARM`|`cross-compiler for cortex-m3 ARM microcontrollers`|
