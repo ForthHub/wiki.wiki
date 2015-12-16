@@ -20,7 +20,6 @@ we could use automatic fetching of stars like this: ![](https://img.shields.io/g
 But since the star-fetching API call often fails, is better to write the number manually. They seem to be working on that: https://github.com/badges/shields/issues/529
 -->
 
-## Candidates
 
 | :star: | Name / Link | Lang | Based on | Description |
 |:------:|:------------|:-----|:---------|:------------|
@@ -32,5 +31,3 @@ But since the star-fetching API call often fails, is better to write the number 
 |`46`|[swapforth](https://github.com/jamesbowman/swapforth)|Assembly||Swapforth is a cross-platform 32-bit ANS Forth|
 |`3`|[uForth](https://github.com/tcoram/uforth)|C||A very portable (embeddable) switch threaded forth.|
 
-
-* ...
