@@ -1,12 +1,23 @@
-<!--- INSTRUCTIONS
+<!---
 
-If you're in a hurry just add the repository URL at the end of this page.
+INSTRUCTIONS
+------------
 
-If you have time to do it well, copy and paste the following template row to the end of the table, replacing the placeholders with the real values.
+If you're in a hurry just add the repository URL at the end of this page like this:
 
-![](https://img.shields.io/github/stars/USER_AND_REPO.svg?style=social&label=%20)|NAME|[USER_AND_REPO](https://github.com/USER_AND_REPO)|LANGUAGE|BASED_ON|SHORT_DESCRIPTION|
+* https://github.com/USER_AND_REPO
 
-WARNING: sometimes the star-fetching API fails. They seem to be working on that: https://github.com/badges/shields/issues/529
+To do it properly copy and paste the following template row to the end of the table, replacing the placeholders with the real values.
+
+|STARS|[NAME](https://github.com/USER_AND_REPO)|LANGUAGE|BASED_ON|SHORT_DESCRIPTION|
+
+
+ABOUT THE STARS:
+----------------
+
+we could use automatic fetching of stars like this: ![](https://img.shields.io/github/stars/USER_AND_REPO.svg?style=social&label=%20)
+
+But since the star-fetching API call often fails, is better to write the number manually. They seem to be working on that: https://github.com/badges/shields/issues/529
 -->
 
 ## Candidates
