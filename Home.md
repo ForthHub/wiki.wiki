@@ -1,3 +1,20 @@
-Forth - this is an unique concept designed to create a problem-oriented programming language.
-You have a problem and you need to solve it? Forth does not solve it. Forth solves nothing. But Forth allows you to solve any problem. If you can handle Forth, of course.
-For those people who develop in Forth, Forth has become an integral part of the mind and brain. We now forever lost for the mainstream. We have an own path. Feel free to come with Forth.
+Welcome to the ForthHub wiki!
+
+> One principle that guided the evolution of Forth and continues to guide its
+> application, is blunty: Keep It Simple. A simple solution has elegance. It is
+> the result of exacting effort to understand the *real* problem and is
+> recognized by its compelling sense of rightness. I stress this point because
+> it contradicts the conventional view that power increases with complexity.
+> Simplicity provides confidence, reliability, compactnes, and speed.
+> 
+> (...)
+> 
+> Forth provides a natural means of communication between man and the smart
+> machines he is surronding himself with. This requires that it share
+> characteristics of human languages, including compactness, versatility, and
+> extensibility. I cannot imagine a better language for writing programs,
+> expressing algorithms, or understanding computers.
+
+Charles H. Moore, foreword to the second edition of Leo Brodie's *Starting Forth*.
+
+
