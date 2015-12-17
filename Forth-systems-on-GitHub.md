@@ -32,7 +32,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |22|[DurexForth](https://github.com/jkotlinski/durexforth)|Assembly|6502|Modern C64 Forth|
 |60|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth|
 |5|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
-||[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
+|8|[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
 |20|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror|
 |7|[gnooth/forth](https://github.com/gnooth/forth)|Assembly|x64|64-bit native code Forth 200x|
 |3|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine|
