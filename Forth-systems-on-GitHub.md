@@ -20,6 +20,7 @@ we could use automatic fetching of stars like this: ![](https://img.shields.io/g
 But since the star-fetching API call often fails, is better to write the number manually. They seem to be working on that: https://github.com/badges/shields/issues/529
 -->
 
+Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:---------|:------------|
