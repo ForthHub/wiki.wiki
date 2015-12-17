@@ -41,6 +41,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |23|[JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm)|Assembly|ARM|ARM port of JonesForth|
 |49|[lbForth](https://github.com/larsbrinkhoff/lbForth)|Forth|x86|Self-hosting metacompiled Forth, bootstrapping from a few lines of C|
 |7|[m3forth](https://github.com/oco2000/m3forth)|Forth|ARM|Cross-compiler for Cortex-M3|
+|3|[megaforth](https://github.com/ehaliewicz/megaforth)|Assembly|68000|Forth designed for the Sega Megadrive|
 |6|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
 |9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
 |41|[pForth](https://github.com/philburk/pforth)|C||Portable Forth|
