@@ -24,6 +24,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:---------|:------------|
+||[AmForth](https://github.com/search?q=amforthtype=Repositories&s=updated)|Assembly|AVR, MSP430||
 |13|[asforth](https://github.com/nfz/asforth)|Assembly|AVR|Subroutine threaded Forth for Atmega328|
 |6|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |29|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
