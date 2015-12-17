@@ -38,6 +38,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |6|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
 |9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
 |8|[PicForth](https://github.com/samueltardieu/picforth)|Forth|PIC16|Forth cross-compiler for PIC16Fxxx|
+|126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
 |4|[project-k](https://github.com/hcchengithub/project-k)|JavaScript||Forth kernel in JavaScript|
 |3|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
 |46|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
