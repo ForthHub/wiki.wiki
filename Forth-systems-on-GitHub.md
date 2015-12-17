@@ -25,6 +25,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:---------|:------------|
 |6|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
+|29|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
 |30|[DCPU](https://github.com/hellige/dcpu)|Assembly|DCPU-16|Forth for Notch's DCPU-16|
 |22|[DurexForth](https://github.com/jkotlinski/durexforth)|Assembly|6502|Modern C64 Forth|
 |60|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth|
