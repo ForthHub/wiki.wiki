@@ -24,9 +24,9 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 ## Forths in Assembly
 
-| :star: | Name / Link | Lang | CPU | Description |
+|:star:| Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
-|**|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
+|:sparkles:|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
 |126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
 |46|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
 |44|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|x86|ANS FORTH version of jonesforth|
