@@ -37,7 +37,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |13|[asforth](https://github.com/nfz/asforth)|Assembly|AVR|Subroutine threaded Forth for Atmega328|
 |9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
 |8|[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
-|7|[gnooth/forth](https://github.com/gnooth/forth)|Assembly|x64|64-bit native code Forth 200x|
+|7|[feline](https://github.com/gnooth/feline)|Assembly|x64|64-bit native code Forth 200x|
 |6|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
 |3|[j1eforth](https://github.com/samawati/j1eforth)|Assembly|J1|eForth for the j1|
 |3|[megaforth](https://github.com/ehaliewicz/megaforth)|Assembly|68000|Forth designed for the Sega Megadrive|
