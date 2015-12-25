@@ -42,6 +42,9 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |3|[j1eforth](https://github.com/samawati/j1eforth)|Assembly|J1|eForth for the j1|
 |3|[megaforth](https://github.com/ehaliewicz/megaforth)|Assembly|68000|Forth designed for the Sega Megadrive|
 |1|[CF430R](https://github.com/mikalus/CF430FR)|Assembly|MSP430|CamelForth for MSP430|
+|1|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
+|1|[MecrispStellaris](http://mecrisp.sourceforge.net)|Assembly|ARM Cortex|Mecrisp Stellaris Forth for ARM Cortex Architectures|
+
 
 ## Forths in Forth
 
