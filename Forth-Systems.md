@@ -7,7 +7,7 @@ If you're in a hurry just add the repository URL at the end of this page like th
 
 * https://github.com/USER_AND_REPO
 
-To do it properly copy and paste the following template row to the end of the table, replacing the placeholders with the real values.  Please keep the list in alphabetical order.
+To do it properly copy and paste the following template row to the end of the table, replacing the placeholders with the real values.
 
 |STARS|[NAME](https://github.com/USER_AND_REPO)|LANGUAGE|BASED_ON|SHORT_DESCRIPTION|
 
@@ -76,3 +76,4 @@ https://github.com/Lehs/BIG-INTEGER-ANS-FORTH
 |13|[staapl](https://github.com/zwizwa/staapl)|Racket|PIC18|Racket-based Forth / Macro Assembler on steroids for PIC18F|
 |3|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
 |3|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
+|3|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
