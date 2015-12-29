@@ -57,8 +57,6 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |7|[m3forth](https://github.com/oco2000/m3forth)|Forth|ARM|Cross-compiler for Cortex-M3|
 |6|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |5|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
-|3|[FIG-Forth](https://github.com/Lehs/BIG-INTEGER-ANS-FORTH)|Forth|||
-https://github.com/Lehs/BIG-INTEGER-ANS-FORTH
 |2|[sbc09 Forth](https://github.com/6809/sbc09)|Forth|6809||
 
 ## Forths in JavaScript and other scripted languages
