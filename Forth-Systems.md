@@ -28,7 +28,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |:------:|:------------|:-----|:----|:------------|
 |:sparkles:|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
 |126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
-|46|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
+|53|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
 |44|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|x86|ANS FORTH version of jonesforth|
 |30|[DCPU](https://github.com/hellige/dcpu)|Assembly|DCPU-16|Forth for Notch's DCPU-16|
 |29|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
