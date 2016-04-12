@@ -44,7 +44,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |2|[MecrispStellaris](https://github.com/jjonethal/mecrisp-stellaris)|Assembly|ARM Cortex|Mecrisp Stellaris Forth for ARM Cortex Architectures|
 |1|[CF430R](https://github.com/mikalus/CF430FR)|Assembly|MSP430|CamelForth for MSP430|
 |1|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
-|1|[hForth](https://github.com/nealcrook/hForth|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
+|1|[hForth](https://github.com/nealcrook/hForth)|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
 
 
 ## Forths in Forth
