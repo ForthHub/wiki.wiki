@@ -70,6 +70,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |3|[forthlike](https://github.com/Omnifarious/forthlike)|Python||A very simple Forth-like language implemented in Python|
 |2|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine|
 |9|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
+|15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
 
 ## Forths in Other Languages
 
