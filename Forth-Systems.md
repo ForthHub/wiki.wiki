@@ -58,7 +58,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |6|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |5|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
 |2|[sbc09 Forth](https://github.com/6809/sbc09)|Forth|6809||
-|2|[CamelForth](https://github.com/nealcrook/multicomp6809/tree/master/camelforth)|Meta-compiled Forth|6809||
+|2|[CamelForth](https://github.com/nealcrook/multicomp6809/tree/master/camelforth)|Forth|6809||
 
 ## Forths in JavaScript and other scripted languages
 
