@@ -15,6 +15,8 @@ https://github.com/harrypower/Rpi_Gforth_GPIO
 https://github.com/harrypower/BBB_Gforth_gpio  
 https://github.com/ralfdoering/forthlcd  
 https://github.com/lowfatcomputing/teensy-anc  
+https://github.com/jamesbowman/forth-ft800  
+https://github.com/EvansWinner/propforth-pomodoro  
 
 ### Cryptology
 http://hub.darcs.net/pointfree/forth-crypt  
@@ -37,21 +39,25 @@ https://github.com/scotws/tasm65816
 https://github.com/scotws/tasm65c02  
 https://github.com/scotws/tdis65816  
 
+### Simulators/Emulators
+https://github.com/forthnutter/WFZ180Sim  
+https://github.com/scotws/crude65816  
+
+### Bindings
+https://github.com/schmx/sdl-forth  
+https://github.com/schmx/jackit-forth  
+https://github.com/cthulhuology/amqp.fs  
+
+### Libraries
+https://github.com/Phantasus/fflow  
+https://github.com/larsbrinkhoff/forth16  
+https://github.com/ForthHub/only-standard-definitions  
+https://github.com/uho/stringstack  
+
 ### Misc
 https://github.com/harrypower/Gforth-Tools  
-https://github.com/forthnutter/WFZ180Sim  
-https://github.com/cthulhuology/amqp.fs  
 https://github.com/cthulhuology/base64.fs  
 https://github.com/flagxor/be2  
 https://github.com/rbsexton/cm3forthtools  
-https://github.com/scotws/crude65816  
-https://github.com/Phantasus/fflow  
 https://github.com/larsbrinkhoff/forth-continuous-integration  
-https://github.com/jamesbowman/forth-ft800  
-https://github.com/larsbrinkhoff/forth16  
 https://github.com/gerryjackson/forth2012-test-suite  
-https://github.com/schmx/jackit-forth  
-https://github.com/ForthHub/only-standard-definitions  
-https://github.com/EvansWinner/propforth-pomodoro  
-https://github.com/schmx/sdl-forth  
-https://github.com/uho/stringstack  
