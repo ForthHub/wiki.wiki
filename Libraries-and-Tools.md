@@ -17,6 +17,7 @@ https://github.com/rbsexton/cm3forthtools
 https://github.com/scotws/crude65816  
 https://github.com/mikalus/fa430  
 https://github.com/Phantasus/fflow  
+https://github.com/igor-m/Floating-Point-Library-for-FlashForth  
 https://github.com/larsbrinkhoff/forth-continuous-integration  
 https://github.com/jamesbowman/forth-ft800  
 https://github.com/larsbrinkhoff/forth16  
