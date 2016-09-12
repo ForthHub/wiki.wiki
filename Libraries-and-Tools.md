@@ -28,6 +28,7 @@ https://github.com/cthulhuology/http.fs
 https://github.com/schmx/jackit-forth  
 https://github.com/cthulhuology/mersenne.fs  
 https://github.com/forthy42/net2o-ec  
+https://github.com/ForthHub/only-standard-definitions  
 https://github.com/EvansWinner/propforth-pomodoro  
 https://github.com/schmx/sdl-forth  
 https://github.com/cthulhuology/sha1.fs  
