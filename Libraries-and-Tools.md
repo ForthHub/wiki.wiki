@@ -1,3 +1,6 @@
+http://hub.darcs.net/pointfree/amforth-RA8875  
+http://hub.darcs.net/pointfree/amforth-W25Qx  
+http://hub.darcs.net/pointfree/forth-crypt  
 https://github.com/weldongoree/4crypt  
 https://github.com/harrypower/BBB_Gforth_gpio  
 https://github.com/Lehs/BIG-INTEGER-ANS-FORTH  
