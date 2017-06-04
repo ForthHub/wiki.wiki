@@ -1,7 +1,6 @@
 ### Game engines
-https://github.com/rogerlevy/bubble_saturn-cycle  
-https://github.com/rogerlevy/bubble_engine-subrepo  
-https://github.com/rogerlevy/superultra  
+https://github.com/rogerlevy/bubble-internal
+https://github.com/rogerlevy/lantern-internal
 
 ### Networking
 https://github.com/harrypower/gforth_webserver  
