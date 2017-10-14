@@ -38,6 +38,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |13|[asforth](https://github.com/nfz/asforth)|Assembly|AVR|Subroutine threaded Forth for Atmega328|
 |9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
 |8|[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
+|8|[FastForth](https://github.com/jean-michel/FAST-FORTH)|Assembly|MSP430|Forth for all MSP430 FRAM devices, with SD card FAT16/32 and much more|
 |7|[feline](https://github.com/gnooth/feline)|Assembly|x64|64-bit native code Forth 200x|
 |6|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
 |3|[j1eforth](https://github.com/samawati/j1eforth)|Assembly|J1|eForth for the j1|
