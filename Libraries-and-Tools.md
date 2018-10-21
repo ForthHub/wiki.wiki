@@ -1,7 +1,6 @@
 ### Game engines
-https://github.com/rogerlevy/ramen
-https://github.com/rogerlevy/3dpack
-https://github.com/rogerlevy/linkgoesforth
+[Ramen](https://github.com/rogerlevy/ramen)
+[3D Packet](https://github.com/rogerlevy/3dpack)
 
 ### Networking
 https://github.com/harrypower/gforth_webserver  
@@ -60,7 +59,7 @@ https://github.com/schmx/sdl-forth
 https://github.com/schmx/jackit-forth  
 https://github.com/cthulhuology/sdlforth  
 https://github.com/cthulhuology/amqp.fs  
-https://github.com/rogerlevy/afkit
+[AllegroForthKit](https://github.com/rogerlevy/afkit)
 
 ### Libraries
 https://github.com/irdvo/ffl  
