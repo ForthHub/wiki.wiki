@@ -79,10 +79,11 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
-|41|[pForth](https://github.com/philburk/pforth)|C||Portable Forth|
-|20|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror|
-|13|[staapl](https://github.com/zwizwa/staapl)|Racket|PIC18|Racket-based Forth / Macro Assembler on steroids for PIC18F|
-|3|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
-|3|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
-|3|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
+|165|[pForth](https://github.com/philburk/pforth)|C||Portable Forth|
+|49|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror|
+|30|[reforth](https://github.com/seanpringle/reforth)|C||Rethinking Forth |
+|25|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
+|23|[staapl](https://github.com/zwizwa/staapl)|Racket|PIC18|Racket-based Forth / Macro Assembler on steroids for PIC18F|
+|7|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
+|4|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
 |1|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
