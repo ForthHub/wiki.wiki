@@ -1,7 +1,15 @@
 ### Game engines
 - Ramen - https://github.com/rogerlevy/ramen
 - 3D Packet - https://github.com/rogerlevy/3dpack
+- GLforth: http://www.complang.tuwien.ac.at/anton/lvas/stack-abgaben/07w/glforth/
 - Legacy OpenGL/SDL tutorial in gforth: https://github.com/Lecrapouille/GraphicsLessonInGforth
+
+### SQL
+- pdf: http://www.complang.tuwien.ac.at/anton/euroforth/ef13/papers/nelson.pdf
+- zip: http://www.mpeforth.com/arena/forthql-1.0.zip from https://www.mpeforth.com/
+
+### GUI (gtk+, ...)
+- pdf: http://www.complang.tuwien.ac.at/anton/euroforth/ef10/papers/mahlow.pdf
 
 ### Networking
 https://github.com/harrypower/gforth_webserver  
