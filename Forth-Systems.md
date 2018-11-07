@@ -47,7 +47,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |1|[CF430R](https://github.com/mikalus/CF430FR)|Assembly|MSP430|CamelForth for MSP430|
 |1|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
 |1|[hForth](https://github.com/nealcrook/hForth)|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
-
+|0|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V and MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
 
 ## Forths in Forth
 
