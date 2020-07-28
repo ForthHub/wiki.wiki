@@ -48,7 +48,8 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |1|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
 |1|[hForth](https://github.com/nealcrook/hForth)|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
 |0|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V, MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
-
+|27|[ciforth](https://github.com/albertvanderhorst/ciforth)|Assembly|x86, x64|Compiler factory for 16/32/64 bit msdos/Linux/Windows/OSX/standalone|
+|3|[lina](https://github.com/albertvanderhorst/ciforth)|Assembly|x86|ciforth version for 32 bit Linux|
 ## Forths in Forth
 
 | :star: | Name / Link | Lang | CPU | Description |
