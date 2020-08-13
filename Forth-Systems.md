@@ -57,11 +57,13 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |49|[lbForth](https://github.com/larsbrinkhoff/lbForth)|Forth|x86|Self-hosting metacompiled Forth, bootstrapping from a few lines of C|
 |8|[PicForth](https://github.com/samueltardieu/picforth)|Forth|PIC16|Forth cross-compiler for PIC16Fxxx|
 |8|[myforth-arduino](https://github.com/CharleyShattuck/myforth-arduino)|Forth|AVR|Simple, non-standard, tethered Forth for the Arduino|
+|8|[solo-forth](https://github.com/programandala-net/solo-forth)|Forth|Z80|Standard-Forth for ZX Spectrum 128 upwards|
 |7|[m3forth](https://github.com/oco2000/m3forth)|Forth|ARM|Cross-compiler for Cortex-M3|
 |6|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |5|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
 |2|[sbc09 Forth](https://github.com/6809/sbc09)|Forth|6809||
 |2|[CamelForth](https://github.com/nealcrook/multicomp6809/tree/master/camelforth)|Forth|6809||
+
 
 
 ## Forths in JavaScript and other scripted languages
