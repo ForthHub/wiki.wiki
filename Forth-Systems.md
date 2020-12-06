@@ -79,6 +79,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |2|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine|
 |30|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
 |15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
+|8|[webForth](https://github.com/mitra42/webforth)|Javascript|eForth|Forth implemented in Forth and JS, runs in browser or Node|
 
 ## Forths in Other Languages
 
@@ -92,3 +93,5 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |7|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
 |4|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
 |1|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
+|8|[webForth](https://github.com/mitra42/webforth)|C|eForth|Forth implemented in Forth and C runs currently in Arduino|
+
