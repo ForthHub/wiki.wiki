@@ -93,5 +93,5 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |7|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
 |4|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
 |1|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
-|8|[webForth](https://github.com/mitra42/webforth)|C|eForth|Forth implemented in Forth and C runs currently in Arduino|
+|8|[webForth](https://github.com/mitra42/webforth)|C|eForth|Forth implemented in Forth and C runs currently in Arduino or ESP8266|
 
