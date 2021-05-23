@@ -81,7 +81,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |30|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
 |15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
 |8|[webForth](https://github.com/mitra42/webforth)|Javascript|eForth|Forth implemented in Forth and JS, runs in browser or Node|
-|4|[#MOBLuSE_FORTH](https://github.com/mobluse/mobluse_forth.sb2)|Scratch 2||Runs in browser, Tosh, Scratch 2, or Scratch 3|
+|4|[#MOBLuSE_FORTH](https://github.com/mobluse/mobluse_forth.sb2)|Scratch 2||Runs in modern browser, Tosh, Scratch 2, or Scratch 3|
 
 ## Forths in Other Languages
 
