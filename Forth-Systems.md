@@ -50,7 +50,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |0|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V, MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
 |27|[ciforth](https://github.com/albertvanderhorst/ciforth)|Assembly|x86, x64|Compiler factory for 16/32/64 bit msdos/Linux/Windows/OSX/standalone|
 |3|[lina](https://github.com/albertvanderhorst/ciforth)|Assembly|x86|ciforth version for 32 bit Linux|
-||[nopforth](https://github.com/iru-/nopforth|Assembly|x86-64, arm64 (wip)|Forth dialect for macOS, Linux, *BSD and Windows| 
+||[nopforth](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64 (wip)|Forth dialect for macOS, Linux, *BSD and Windows| 
 
 ## Forths in Forth
 
