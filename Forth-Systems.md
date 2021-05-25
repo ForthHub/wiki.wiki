@@ -59,7 +59,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |262|[lbForth](https://github.com/larsbrinkhoff/lbForth)|Forth|x86|Self-hosting metacompiled Forth, bootstrapping from a few lines of C|
 |32|[CamelForth](https://github.com/nealcrook/multicomp6809/tree/master/camelforth)|Forth|6809||
 |35|[myforth-arduino](https://github.com/CharleyShattuck/myforth-arduino)|Forth|AVR|Simple, non-standard, tethered Forth for the Arduino|
-|28|[SP-Forth](https://github.com/rufig/spf)|Forth|x86|Forth-94, 32bit, native code, peephole optimization, Windows and Linux hosts. The source are also [available in utf-8](https://github.com/rufig/spf4-utf8).|
+|28|[SP-Forth](https://github.com/rufig/spf)|Forth|x86|Forth-94, 32bit, native code, peephole optimization, Windows and Linux hosts, [multitasking](http://spf.sourceforge.net/docs/intro.en.html#task) out of the box. The sources are also [available in utf-8](https://github.com/rufig/spf4-utf8).|
 |25|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |18|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
 |15|[sbc09 Forth](https://github.com/6809/sbc09)|Forth|6809||
