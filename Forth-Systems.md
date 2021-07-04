@@ -87,14 +87,14 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
 |369|[pForth](https://github.com/philburk/pforth)|C||Portable Forth|
+|95|[gForth](https://github.com/forthy42/gforth)|C||Gforth mirror|
 |59|[PlanckForth](https://github.com/nineties/planckforth)|C||Bootstrapping an Interpreter from Handwritten 1KB Binary (minimal loadstage 1 with one-letter words followed by a stage 2 bootstrap-include)|
-|49|[Gforth](https://github.com/forthy42/gforth)|C||Gforth mirror|
-|30|[reforth](https://github.com/seanpringle/reforth)|C||Rethinking Forth |
-|25|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
-|23|[staapl](https://github.com/zwizwa/staapl)|Racket|PIC18|Racket-based Forth / Macro Assembler on steroids for PIC18F|
-|7|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
-|4|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
-|1|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
-|8|[webForth](https://github.com/mitra42/webforth)|C|eForth|Forth implemented in Forth and C runs currently in Arduino or ESP8266|
+|58|[reforth](https://github.com/seanpringle/reforth)|C||Rethinking Forth |
+|48|[rtForth](https://github.com/chengchangwu/rtforth)|Rust||Forth implemented in Rust for realtime application|
+|31|[staapl](https://github.com/zwizwa/staapl)|Racket|PIC18|Racket-based Forth / Macro Assembler on steroids for PIC18F|
+|16|[webForth](https://github.com/mitra42/webforth)|C|eForth|Forth implemented in Forth and C runs currently in Arduino or ESP8266|
+|13|[uForth](https://github.com/tcoram/uforth)|C||Very portable (embeddable) switch threaded Forth|
+|12|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
+|9|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
 |1|[BoardForth](https://github.com/CCurl/BoardForth)|C|Varied|Forth implemented in C and Forth, runs on the PC and development boards|
 
