@@ -83,6 +83,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |4|[#MOBLuSE_FORTH](https://github.com/mobluse/mobluse_forth.sb2)|Scratch 2||Runs in modern browser, Tosh, Scratch 2, or Scratch 3|
 
 ## Forths in Other Languages
+Stars updated at 2021-07-04
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
