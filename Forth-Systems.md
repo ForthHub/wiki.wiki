@@ -61,6 +61,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |35|[myforth-arduino](https://github.com/CharleyShattuck/myforth-arduino)|Forth|AVR|Simple, non-standard, tethered Forth for the Arduino|
 |28|[SP-Forth](https://github.com/rufig/spf) (v4)|Forth|x86|Forth-94, 32bit, native code, peephole optimization, Windows and Linux hosts, [multitasking](http://spf.sourceforge.net/docs/intro.en.html#task) out of the box. The sources are also [available in utf-8](https://github.com/rufig/spf4-utf8).|
 |25|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
+|20|[Able Forth](https://github.com/ablevm/able-forth)|Forth|Custom VM|A Forth-like programming language that targets the AbleVM.
 |18|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
 |15|[sbc09 Forth](https://github.com/6809/sbc09)|Forth|6809||
 |13|[PicForth](https://github.com/samueltardieu/picforth)|Forth|PIC16|Forth cross-compiler for PIC16Fxxx|
