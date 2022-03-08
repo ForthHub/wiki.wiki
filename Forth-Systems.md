@@ -52,6 +52,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |3|[lina](https://github.com/albertvanderhorst/ciforth)|Assembly|x86|ciforth version for 32 bit Linux|
 ||[nop](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64|Forth dialect for macOS, Linux, *BSD and Windows| 
 ||[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
+|10|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions|
 ## Forths in Forth
 
 | :star: | Name / Link | Lang | CPU | Description |
@@ -67,7 +68,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |13|[PicForth](https://github.com/samueltardieu/picforth)|Forth|PIC16|Forth cross-compiler for PIC16Fxxx|
 |12|[m3forth](https://github.com/oco2000/m3forth)|Forth|ARM|Cross-compiler for Cortex-M3|
 |8|[solo-forth](https://github.com/programandala-net/solo-forth)|Forth|Z80|Standard-Forth for ZX Spectrum 128 upwards|
-|28|[VolksForth](https://github.com/forth-ev/VolksForth)|Forth|6502,68000,CP/M|16-bit|Forth for 8-bit and 16-bit Maschines|
+|28|[VolksForth](https://github.com/forth-ev/VolksForth)|Forth|6502,68000,CP/M|16-bit|Forth for 8-bit and 16-bit Machines|
 
 ## Forths in JavaScript and other scripted languages
 
