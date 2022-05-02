@@ -83,6 +83,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
 |8|[webForth](https://github.com/mitra42/webforth)|Javascript|eForth|Forth implemented in Forth and JS, runs in browser or Node|
 |4|[#MOBLuSE_FORTH](https://github.com/mobluse/mobluse_forth.sb2)|Scratch 2||Runs in modern browser, Tosh, Scratch 2, or Scratch 3|
+|16|[yoda](https://github.com/Bushmills/yoda/)|Bash|| An experimental implementation that is close to Forth-2012 (see [missing](https://github.com/Bushmills/yoda/blob/main/missing)). It produces subroutine-threaded code of the underlying machine (i.e. Bash).|
 
 ## Forths in Other Languages
 Stars updated at 2021-07-04
