@@ -53,6 +53,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 ||[nop](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64|Forth dialect for macOS, Linux, *BSD and Windows| 
 ||[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
 |10|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions|
+
 ## Forths in Forth
 
 | :star: | Name / Link | Lang | CPU | Description |
@@ -74,6 +75,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
+|200|[WAForth](https://github.com/remko/waforth)|WebAssembly||Bootstrapping dynamic Forth Interpreter/Compiler for WebAssembly|
 |61|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth|
 |4|[project-k](https://github.com/hcchengithub/project-k)|JavaScript||Forth kernel in JavaScript|
 |3|[Sonnet](https://github.com/doy/sonnet)|Lua||forth-like language interpreter, written in lua|
