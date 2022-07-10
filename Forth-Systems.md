@@ -93,6 +93,7 @@ Stars updated at 2021-07-04
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
 |369|[pForth](https://github.com/philburk/pforth)|C||Portable Forth|
+|265|[zForth](https://github.com/zevv/zForth)|C|Most|zForth: tiny, embeddable, flexible, compact Forth scripting language for embedded systems |
 |95|[gForth](https://github.com/forthy42/gforth)|C||Gforth mirror|
 |59|[PlanckForth](https://github.com/nineties/planckforth)|C||Bootstrapping an Interpreter from Handwritten 1KB Binary (minimal loadstage 1 with one-letter words followed by a stage 2 bootstrap-include)|
 |58|[reforth](https://github.com/seanpringle/reforth)|C||Rethinking Forth |
@@ -103,4 +104,3 @@ Stars updated at 2021-07-04
 |12|[Creole Forth](https://github.com/tiluser/Creole-Forth)|Pascal||Scripting language in the form of a Delphi/Lazarus component|
 |9|[dclang](https://github.com/akjmicro/dclang)|C||Forth-inspired RPN language|
 |1|[BoardForth](https://github.com/CCurl/BoardForth)|C|Varied|Forth implemented in C and Forth, runs on the PC and development boards|
-
