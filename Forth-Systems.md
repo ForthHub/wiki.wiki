@@ -53,6 +53,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 ||[nop](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64|Forth dialect for macOS, Linux, *BSD and Windows| 
 ||[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
 |10|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions|
+||[UF](http://www.call-with-current-continuation.org/uf/uf.html)|Assembly|UXN|Forth system for the UXN virtual machine
 
 ## Forths in Forth
 
