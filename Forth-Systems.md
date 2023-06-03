@@ -79,16 +79,16 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |:------:|:------------|:-----|:----|:------------|
 |200|[WAForth](https://github.com/remko/waforth)|WebAssembly||Bootstrapping dynamic Forth Interpreter/Compiler for WebAssembly|
 |61|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth|
-|4|[project-k](https://github.com/hcchengithub/project-k)|JavaScript||Forth kernel in JavaScript|
+|42|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine based on [project-k](https://github.com/hcchengithub/project-k)|
+|30|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
+|20|[project-k](https://github.com/hcchengithub/project-k)|JavaScript||Forth kernel in JavaScript|
+|16|[yoda](https://github.com/Bushmills/yoda/)|Bash|| An experimental implementation that is close to Forth-2012 (see [missing](https://github.com/Bushmills/yoda/blob/main/missing)). It produces subroutine-threaded code of the underlying machine (i.e. Bash).|
+|15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
 |3|[Sonnet](https://github.com/doy/sonnet)|Lua||forth-like language interpreter, written in lua|
 |3|[forthlike](https://github.com/Omnifarious/forthlike)|Python||A very simple Forth-like language implemented in Python|
-|2|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine|
-|30|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
-|15|[jsforth](https://github.com/eatonphil/jsforth)|Javascript||A simple Forth-like language with a web-based REPL|
 |8|[webForth](https://github.com/mitra42/webforth)|Javascript|eForth|Forth implemented in Forth and JS, runs in browser or Node|
 |4|[#MOBLuSE_FORTH](https://github.com/mobluse/mobluse_forth.sb2)|Scratch 2||Runs in modern browser, Tosh, Scratch 2, or Scratch 3|
-|16|[yoda](https://github.com/Bushmills/yoda/)|Bash|| An experimental implementation that is close to Forth-2012 (see [missing](https://github.com/Bushmills/yoda/blob/main/missing)). It produces subroutine-threaded code of the underlying machine (i.e. Bash).|
-[0][ChatFORTH](https://github.com/hcchengithub/ChatFORTH)|JavaScript||any OS|FORTH that chats with OpenAI ChatGPT|
+|0|[ChatFORTH](https://github.com/hcchengithub/ChatFORTH)|JavaScript|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|FORTH that chats with OpenAI ChatGPT|
 
 ## Forths in Other Languages
 Stars updated at 2021-07-04
