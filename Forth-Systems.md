@@ -54,6 +54,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 ||[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
 |10|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions. An alternate EEPROM image provides full support for the ANS94 Core word set.|
 ||[UF](http://www.call-with-current-continuation.org/uf/uf.html)|Assembly|UXN|Forth system for the UXN virtual machine
+|48|[FiveForths](https://github.com/aw/fiveforths)|Assembly|RISC-V|Tiny Forth written in hand-coded RISC-V assembly, initially designed to run on 32-bit microcontrollers|
 
 ## Forths in Forth
 
