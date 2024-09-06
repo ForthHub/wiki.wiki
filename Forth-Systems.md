@@ -110,3 +110,4 @@ Stars updated at 2021-07-04
 |16|[c3](https://github.com/CCurl/c3)|C|Varied|A minimal Forth implemented in C, runs on the PC and development boards|
 |1|[eForth](https://github.com/fdamador/eForth)|go|Varied|eForth implemented in go, for comparison purposes|
 |3|[toolboxforth](https://github.com/tcoram/toolboxforth)|C|uForth/various|Highly portable, modifiable,opinionated Forth(ish) language for PC and MCUs|
+|29|[CL-Forth](https://github.com/gmpalter/cl-forth)|Lisp|Any 64-bit|Common Lisp implementation of the Forth 2012 Standard|
