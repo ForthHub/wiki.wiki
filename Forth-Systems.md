@@ -31,10 +31,11 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
 |53|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
 |44|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|x86|ANS FORTH version of jonesforth|
-|33|[Forth500](https://github.com/Robert-van-Engelen/Forth500)|Assembly|SC62015|Standard 2012 FORTH for the Sharp PC-E500 8-bit system|
+|33|[Forth500](https://github.com/Robert-van-Engelen/Forth500)|Assembly|SC62015|Standard 2012 Forth for the Sharp PC-E500|
 |32|[STM8EF](https://github.com/TG9541/stm8ef)|Assembly|STM8|eForth with extensions for $0.20 µCs|
 |30|[DCPU](https://github.com/hellige/dcpu)|Assembly|DCPU-16|Forth for Notch's DCPU-16|
 |29|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
+|27|[Forth850](https://github.com/Robert-van-Engelen/Forth850)|Assembly|Z80|Standard 2012 Forth for the Sharp PC-G850|
 |23|[JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm)|Assembly|ARM|ARM port of JonesForth|
 |22|[DurexForth](https://github.com/jkotlinski/durexforth)|Assembly|6502|Modern C64 Forth|
 |13|[asforth](https://github.com/nfz/asforth)|Assembly|AVR|Subroutine threaded Forth for Atmega328|
