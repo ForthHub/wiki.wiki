@@ -67,7 +67,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |32|[CamelForth](https://github.com/nealcrook/multicomp6809/tree/master/camelforth)|Forth|6809||
 |33|[Camel99 Forth ITC](https://github.com/bfox9900/CAMEL99-ITC)|Forth|CamelForth|Cross-compiled in Forth ASM & Forth for TMS9900/TI-99|
 |35|[myforth-arduino](https://github.com/CharleyShattuck/myforth-arduino)|Forth|AVR|Simple, non-standard, tethered Forth for the Arduino|
-|28|[SP-Forth](https://github.com/rufig/spf) (v4)|Forth|x86|Forth-94, 32bit, native code, peephole optimization, Windows and Linux hosts, [multitasking](http://spf.sourceforge.net/docs/intro.en.html#task) out of the box. The sources are also [available in utf-8](https://github.com/rufig/spf4-utf8).|
+|60|[SP-Forth](https://github.com/rufig/spf) (Version 4, spf4)|Forth|x86| Forth-94, 32bit, native code, peephole optimization, Windows and Linux hosts, [SEH](https://en.wikipedia.org/wiki/Microsoft-specific_exception_handling_mechanisms) and [SIGSEGV](https://en.wikipedia.org/wiki/Segmentation_fault) handling, [multitasking](http://spf.sourceforge.net/docs/intro.en.html#task) out of the box. Sources are also [available in utf-8](https://github.com/rufig/spf4-utf8).|
 |25|[cmFORTH](https://github.com/ForthHub/cmFORTH)|Forth|NC4016||
 |20|[Able Forth](https://github.com/ablevm/able-forth)|Forth|Custom VM|A Forth-like programming language that targets the AbleVM.
 |18|[FIG-Forth](https://github.com/ForthHub/FIG-Forth)|Forth|6502||
