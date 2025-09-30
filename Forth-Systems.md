@@ -82,7 +82,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 | :star: | Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
 |200|[WAForth](https://github.com/remko/waforth)|WebAssembly||Bootstrapping dynamic Forth Interpreter/Compiler for WebAssembly|
-|61|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth|
+|61|[Easy Forth](https://github.com/skilldrick/easyforth)|JavaScript||Small ebook for learning Forth. NB: some bugs were fixed in the [fork](https://github.com/ruv/easyforth).|
 |42|[jeforth.3we](https://github.com/hcchengithub/jeforth.3we)|JavaScript||jeforth 3 words engine based on [project-k](https://github.com/hcchengithub/project-k)|
 |30|[TclForth](https://github.com/wolfwejgaard/tclforth)|Tcl/Tk||Multi-OS Forth using Tcl as its native language|
 |20|[project-k](https://github.com/hcchengithub/project-k)|JavaScript||Forth kernel in JavaScript|
