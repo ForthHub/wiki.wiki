@@ -29,6 +29,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |:sparkles:|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
 |188|[zeptoforth](https://github.com/tabemann/zeptoforth)|Assembly|ARM|zeptoforth is a Cortex-M Forth, currently targeted at RP2040 and RP2350 boards|
 |126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
+|56|[FreeForth2](https://github.com/dan4thewin/FreeForth2)|Assembly|x86 Linux|FreeForth2 offers a novel, lightweight Forth for x86 Linux that deftly blends assembly and Forth|
 |53|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
 |44|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|x86|ANS FORTH version of jonesforth|
 |33|[Forth500](https://github.com/Robert-van-Engelen/Forth500)|Assembly|SC62015|Standard 2012 Forth for the Sharp PC-E500|
