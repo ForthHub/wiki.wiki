@@ -26,39 +26,41 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 
 |:star:| Name / Link | Lang | CPU | Description |
 |:------:|:------------|:-----|:----|:------------|
-|:sparkles:|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
-|188|[zeptoforth](https://github.com/tabemann/zeptoforth)|Assembly|ARM|zeptoforth is a Cortex-M Forth, currently targeted at RP2040 and RP2350 boards|
-|126|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
-|56|[FreeForth2](https://github.com/dan4thewin/FreeForth2)|Assembly|x86 Linux|FreeForth2 offers a novel, lightweight Forth for x86 Linux that deftly blends assembly and Forth|
-|53|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
-|44|[jonesforth](https://github.com/chengchangwu/jonesforth)|Assembly|x86|ANS FORTH version of jonesforth|
-|33|[Forth500](https://github.com/Robert-van-Engelen/Forth500)|Assembly|SC62015|Standard 2012 Forth for the Sharp PC-E500|
-|32|[STM8EF](https://github.com/TG9541/stm8ef)|Assembly|STM8|eForth with extensions for $0.20 µCs|
-|30|[DCPU](https://github.com/hellige/dcpu)|Assembly|DCPU-16|Forth for Notch's DCPU-16|
-|29|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
-|27|[Forth850](https://github.com/Robert-van-Engelen/Forth850)|Assembly|Z80|Standard 2012 Forth for the Sharp PC-G850|
-|23|[JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm)|Assembly|ARM|ARM port of JonesForth|
-|22|[DurexForth](https://github.com/jkotlinski/durexforth)|Assembly|6502|Modern C64 Forth|
-|13|[asforth](https://github.com/nfz/asforth)|Assembly|AVR|Subroutine threaded Forth for Atmega328|
-|9|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
-|8|[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
-|8|[FastForth](https://github.com/jean-michel/FAST-FORTH)|Assembly|MSP430|Forth for all MSP430 FRAM devices, with SD card FAT16/32 and much more|
-|7|[feline](https://github.com/gnooth/feline)|Assembly|x64|64-bit native code Forth 200x|
-|6|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
-|3|[j1eforth](https://github.com/samawati/j1eforth)|Assembly|J1|eForth for the j1|
-|3|[megaforth](https://github.com/ehaliewicz/megaforth)|Assembly|68000|Forth designed for the Sega Megadrive|
+|1.4K|[jonesforth](https://github.com/nornagon/jonesforth)|Assembly|x86|Mirror of original(?) jonesforth|
+|323|[STM8EF](https://github.com/TG9541/stm8ef)|Assembly|STM8|eForth with extensions for $0.20 µCs|
+|307|[zeptoforth](https://github.com/tabemann/zeptoforth)|Assembly|ARM|zeptoforth is a Cortex-M Forth, currently targeted at RP2040 and RP2350 boards|
+|297|[Swapforth](https://github.com/jamesbowman/swapforth)|Assembly|J1, FT900, x64|Cross-platform 32-bit ANS Forth|
+|258|[pijFORTHos](https://github.com/organix/pijFORTHos)|Assembly|ARM|Bare-metal FORTH operating system for Raspberry Pi|
+|252|[DurexForth](https://github.com/jkotlinski/durexforth)|Assembly|6502|Modern C64 Forth|
+|112|[FlashForth](https://github.com/oh2aun/flashforth)|Assembly|PIC, AVR|Forth system for the Microchip PIC 18, 24, 30, 33 and the Atmel Atmega |
+|89|[JonesForth-arm](https://github.com/M2IHP13-admin/JonesForth-arm)|Assembly|ARM|ARM port of JonesForth|
+|89|[FiveForths](https://github.com/aw/fiveforths)|Assembly|RISC-V|Tiny Forth written in hand-coded RISC-V assembly, initially designed to run on 32-bit microcontrollers|
+|85|[CoreForth](https://github.com/ekoeppen/CoreForth)|Assembly|ARM|Forth for the Cortex-M3|
+|79|[ciforth](https://github.com/albertvanderhorst/ciforth)|Assembly|x86, x64|Compiler factory for 16/32/64 bit msdos/Linux/Windows/OSX/standalone|
+|79|[lina](https://github.com/albertvanderhorst/ciforth)|Assembly|x86|ciforth version for 32 bit Linux|
+|73|[AmForth](https://github.com/search?q=amforth&type=Repositories&s=updated)|Assembly|AVR, MSP430|_(13 repositories)_|
+|59|[FreeForth2](https://github.com/dan4thewin/FreeForth2)|Assembly|x86 Linux|FreeForth2 offers a novel, lightweight Forth for x86 Linux that deftly blends assembly and Forth|
+|59|[feline](https://github.com/gnooth/feline)|Assembly|x64|64-bit native code Forth 200x|
+|51|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
+|45|[Taliforth2](https://github.com/SamCoVT/TaliForth2)|Assembly|65C02|STC ANS Forth for 65C02 platforms|
+|44|[jonesforth](https://github.com/chengchangwu/jonesforth)❌|Assembly|x86|ANS FORTH version of jonesforth|
+|44|[nop](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64|Forth dialect for macOS, Linux, *BSD and Windows| 
+|42|[OSX-Forth](https://github.com/vygr/OSX-Forth)|Assembly|x86|Forth for OSX|
+|38|[j1eforth](https://github.com/samawati/j1eforth)|Assembly|J1|eForth for the j1|
+|36|[Forth500](https://github.com/Robert-van-Engelen/Forth500)|Assembly|SC62015|Standard 2012 Forth for the Sharp PC-E500|
+|36|[PETTIL](https://github.com/chitselb/pettil)|Assembly|6502|Forth for the Commodore PET 2001|
+|35|[hForth](https://github.com/nealcrook/hForth)|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
+|31|[Forth850](https://github.com/Robert-van-Engelen/Forth850)|Assembly|Z80|Standard 2012 Forth for the Sharp PC-G850|
+|28|[DCPU](https://github.com/hellige/dcpu)|Assembly|DCPU-16|Forth for Notch's DCPU-16|
+|22|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions. An alternate EEPROM image provides full support for the ANS94 Core word set.|
+|13|[asforth](https://github.com/nfz/asforth)❌|Assembly|AVR|Subroutine threaded Forth for Atmega328|
+|11|[megaforth](https://github.com/ehaliewicz/megaforth)|Assembly|68000|Forth designed for the Sega Megadrive|
+|8|[FastForth](https://github.com/jean-michel/FAST-FORTH)❌|Assembly|MSP430|Forth for all MSP430 FRAM devices, with SD card FAT16/32 and much more|
+|7|[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
 |2|[MecrispStellaris](https://github.com/jjonethal/mecrisp-stellaris)|Assembly|ARM Cortex|Mecrisp Stellaris Forth for ARM Cortex Architectures|
-|1|[CF430R](https://github.com/mikalus/CF430FR)|Assembly|MSP430|CamelForth for MSP430|
-|1|[Mecrisp](http://mecrisp.sourceforge.net)|Assembly|MSP430|Mecrisp Forth for MSP430|
-|1|[hForth](https://github.com/nealcrook/hForth)|Assembly|8086, Z80, ARM|hForth for i8086, Z80 and ARM|
-|0|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V, MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
-|27|[ciforth](https://github.com/albertvanderhorst/ciforth)|Assembly|x86, x64|Compiler factory for 16/32/64 bit msdos/Linux/Windows/OSX/standalone|
-|3|[lina](https://github.com/albertvanderhorst/ciforth)|Assembly|x86|ciforth version for 32 bit Linux|
-||[nop](https://github.com/iru-/nopforth)|Assembly|x86-64, arm64|Forth dialect for macOS, Linux, *BSD and Windows| 
-||[ForthModelT](https://github.com/VasylTsv/ForthModelT)|Assembly|PseudoCPU|Forth system targeting a fictional CPU with VM for Windows.
-|10|[Z79Forth](https://github.com/frenchie68/Z79Forth)|Assembly|HD6309E|A complete platform (HW and SW) supporting a 79-STANDARD subset, FORTH-83 and ANS extensions. An alternate EEPROM image provides full support for the ANS94 Core word set.|
-||[UF](http://www.call-with-current-continuation.org/uf/uf.html)|Assembly|UXN|Forth system for the UXN virtual machine
-|48|[FiveForths](https://github.com/aw/fiveforths)|Assembly|RISC-V|Tiny Forth written in hand-coded RISC-V assembly, initially designed to run on 32-bit microcontrollers|
+|1|[CF430R](https://github.com/mikalus/CF430FR)❌|Assembly|MSP430|CamelForth for MSP430|
+|-|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V, MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
+|-|[UF](http://www.call-with-current-continuation.org/uf/uf.html)|Assembly|UXN|Forth system for the UXN virtual machine
 
 ## Forths in Forth
 
