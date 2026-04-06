@@ -61,6 +61,7 @@ Work in progress; see https://github.com/ForthHub/discussion/issues/19.
 |1|[CF430R](https://github.com/mikalus/CF430FR)❌|Assembly|MSP430|CamelForth for MSP430|
 |-|[Mecrisp-Quintus](http://mecrisp.sourceforge.net)|Assembly|RISC-V, MIPS|Mecrisp Quintus Forth for RISC-V RV32IM and PIC32MX (MIPS M4K)|
 |-|[UF](http://www.call-with-current-continuation.org/uf/uf.html)|Assembly|UXN|Forth system for the UXN virtual machine
+|-|[FORTH-CH32VXXX](https://github.com/EBREAK/forth_ch32vxxx)|Assembly|RISCV|stc forth on ch32v20x/ch32v30x|
 
 ## Forths in Forth
 
